@@ -2,8 +2,8 @@
 -- Mini World UGC environment export
 -- format: mwenviron/1   generator: dump_env.lua 1.0.0
 -- face: motion
--- game: 1.60.0
--- generated: 2026-10-29 22:55:00
+-- game: 1.61.0
+-- generated: 2026-11-28 19:59:01
 -- stats: tables=326 functions=487 refs=4 userdata=0 unresolved=0 truncated=0 maxdepth=5 bytes=142548
 -- exported by: ReYueY1ng
 -- source url: https://github.com/ReYueY1ng/miniworld-scripts/3.0/environments

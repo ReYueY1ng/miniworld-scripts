@@ -2,9 +2,9 @@
 -- Mini World UGC environment export
 -- format: mwenviron/1   generator: dump_env.lua 1.0.0
 -- face: official
--- game: 1.60.0
--- generated: 2026-10-29 22:55:00
--- stats: tables=1656 functions=2497 refs=223 userdata=0 unresolved=0 truncated=0 maxdepth=7 bytes=627925
+-- game: 1.61.0
+-- generated: 2026-11-28 19:59:01
+-- stats: tables=1656 functions=2497 refs=223 userdata=0 unresolved=0 truncated=0 maxdepth=7 bytes=627938
 -- exported by: ReYueY1ng
 -- source url: https://github.com/ReYueY1ng/miniworld-scripts/3.0/environments
 -- licensed under: CC BY 4.0
@@ -2498,7 +2498,7 @@ return {
                 ["GetType"] = function(self, reportid, playerid, objid) end, --[[@service DisplayBoard.GetType; @mtype ClientData]]
                 ["IsVisible"] = function(self, reportid, playerid, objid) end, --[[@service DisplayBoard.IsVisible; @mtype ClientData]]
                 ["RefreshComponent"] = function(self, objId, snapshot, version) end, --[[@service DisplayBoard.RefreshComponent; @mtype BoardCast]]
-                ["ReplaceByCfg"] = function(self, playerid, objId, cfg) end, --[[@service DisplayBoard.ReplaceByCfg; @mtype SyncPack]]
+                ["ReplaceByCfg"] = function(self, ishost, playerid, objId, cfg) end, --[[@service DisplayBoard.ReplaceByCfg; @mtype HostAndClient]]
                 ["SetColor"] = function(self, playerid, objId, property, color) end, --[[@service DisplayBoard.SetColor; @mtype SyncPack]]
                 ["SetImage"] = function(self, playerid, objId, property, image) end, --[[@service DisplayBoard.SetImage; @mtype SyncPack]]
                 ["SetNumberAttr"] = function(self, playerid, objId, property, value) end, --[[@service DisplayBoard.SetNumberAttr; @mtype SyncPack]]

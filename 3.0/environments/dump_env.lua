@@ -44,7 +44,7 @@
    A real key that itself starts with `$` is escaped with one extra `$`.
 
  Usage (MWRC console, one line):
-   local p="Z:/home/yuey1ng/mini/miniworld-scripts/3.0/environments/dump_env.lua" local f=io.open(p,"rb") local s=f:read("*a") f:close() return loadstring(s,"dump_env")()
+   local p="Z:/home/yuey1ng/mini/miniworld-scripts/3.0/environments/dump_env.lua" local f=io.open(p,"rb") local s=f:read("*a") f:close() return MWRCClient.rawLoadstring(s,"dump_env")()
  
  Note: it cannot run in the sandbox environments!
 

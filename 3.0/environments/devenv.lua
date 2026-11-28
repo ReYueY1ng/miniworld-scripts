@@ -2,9 +2,9 @@
 -- Mini World UGC environment export
 -- format: mwenviron/1   generator: dump_env.lua 1.0.0
 -- face: dev
--- game: 1.60.0
--- generated: 2026-10-29 22:55:00
--- stats: tables=1654 functions=1650 refs=223 userdata=0 unresolved=0 truncated=0 maxdepth=7 bytes=508887
+-- game: 1.61.0
+-- generated: 2026-11-28 19:59:01
+-- stats: tables=1654 functions=1651 refs=223 userdata=0 unresolved=0 truncated=0 maxdepth=7 bytes=509056
 -- exported by: ReYueY1ng
 -- source url: https://github.com/ReYueY1ng/miniworld-scripts/3.0/environments
 -- licensed under: CC BY 4.0
@@ -417,6 +417,7 @@ return {
                 ["EncodeTableGridInfo"] = function(self, infos) end, --[[@service Backpack.EncodeTableGridInfo; @mtype Normal]]
                 ["EnoughSpaceForItem"] = function(self, playerid, itemid, num) end, --[[@service Backpack.EnoughSpaceForItem; @mtype Normal]]
                 ["GetAllBackPackInstanceIds"] = function(self, playerid, bartype) end, --[[@service Backpack.GetAllBackPackInstanceIds; @mtype Normal]]
+                ["GetBackpackBarEmptyGridList"] = function(self, playerid, bartype) end, --[[@service Backpack.GetBackpackBarEmptyGridList; @mtype Normal]]
                 ["GetGridAttr"] = function(self, playerid, gridid, attr) end, --[[@service Backpack.GetGridAttr; @mtype Normal]]
                 ["GetGridGunInfo"] = function(...) end, --[[@lua]]
                 ["GetGridInfos"] = function(self, playerid, begingridId, endgridId) end, --[[@service Backpack.GetGridInfos; @mtype Normal]]
@@ -2308,7 +2309,7 @@ return {
                 ["GetText"] = function(self, reportid, playerid, objId) end, --[[@service DisplayBoard.GetText; @mtype ClientData]]
                 ["GetType"] = function(self, reportid, playerid, objid) end, --[[@service DisplayBoard.GetType; @mtype ClientData]]
                 ["IsVisible"] = function(self, reportid, playerid, objid) end, --[[@service DisplayBoard.IsVisible; @mtype ClientData]]
-                ["ReplaceByCfg"] = function(self, playerid, objId, cfg) end, --[[@service DisplayBoard.ReplaceByCfg; @mtype SyncPack]]
+                ["ReplaceByCfg"] = function(self, ishost, playerid, objId, cfg) end, --[[@service DisplayBoard.ReplaceByCfg; @mtype HostAndClient]]
                 ["SetColor"] = function(self, playerid, objId, property, color) end, --[[@service DisplayBoard.SetColor; @mtype SyncPack]]
                 ["SetImage"] = function(self, playerid, objId, property, image) end, --[[@service DisplayBoard.SetImage; @mtype SyncPack]]
                 ["SetNumberAttr"] = function(self, playerid, objId, property, value) end, --[[@service DisplayBoard.SetNumberAttr; @mtype SyncPack]]
